@@ -10,7 +10,7 @@
 export const site = {
   name: 'Tanvir',
   fullName: 'Tanvir Hasan',
-  alias: 'creative developer',
+  alias: 'AI engineer',
   role: 'AI Engineer & Creative Developer',
   location: 'Based in Dhaka, Bangladesh. Working worldwide.',
   email: 'hello@tanvir.dev',
@@ -28,7 +28,7 @@ export const site = {
 
 export const hero = {
   greeting: "I'm Tanvir,",
-  italic: 'creative developer.',
+  italic: 'AI engineer.',
   intro:
     'AI Engineer & Creative Developer based in Dhaka, working worldwide. I build intelligent systems, immersive 3D websites, mobile apps and automation workflows.',
 }
