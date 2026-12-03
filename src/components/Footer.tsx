@@ -42,7 +42,7 @@ function BottomBar() {
         ))}
       </div>
       <div className="flex gap-5">
-        <a href={site.cvUrl} download="Tanvir-CV.pdf" className="hover:text-accent">
+        <a href={site.cvUrl} download="cv.pdf" className="hover:text-accent">
           Download CV
         </a>
         <Link to="/legal" className="hover:text-white">

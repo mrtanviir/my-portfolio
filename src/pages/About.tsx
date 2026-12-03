@@ -91,7 +91,7 @@ export default function About() {
 
             <FadeUp delay={0.34} className="mt-9 flex flex-wrap items-center gap-3.5">
               <Magnetic>
-                <a href={site.cvUrl} download="Tanvir-CV.pdf" className="btn-primary rounded-md px-5 py-3">
+                <a href={site.cvUrl} download="cv.pdf" className="btn-primary rounded-md px-5 py-3">
                   Download CV <Download />
                 </a>
               </Magnetic>

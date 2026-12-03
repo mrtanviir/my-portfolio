@@ -19,11 +19,39 @@ export default function Contact() {
     consent: false,
   })
   const [sent, setSent] = useState(false)
+  const [sending, setSending] = useState(false)
+  const [error, setError] = useState<string | null>(null)
   const [copied, setCopied] = useState(false)
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault()
-    setSent(true)
+    setSending(true)
+    setError(null)
+    try {
+      const res = await fetch(`https://formsubmit.co/ajax/${site.email}`, {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          name: `${form.firstName} ${form.lastName}`.trim(),
+          email: form.email,
+          company: form.company || 'N/A',
+          interest: form.interest,
+          message: form.message,
+          _subject: `New Portfolio Message from ${form.firstName} ${form.lastName}`,
+          _template: 'table',
+          _captcha: 'false',
+        }),
+      })
+      if (!res.ok) throw new Error('Failed to send message')
+      setSent(true)
+    } catch {
+      setError(`Could not send automatically right now. Please email directly at ${site.email}.`)
+    } finally {
+      setSending(false)
+    }
   }
 
   const copyEmail = async () => {
@@ -75,8 +103,8 @@ export default function Contact() {
                       Thank you, <span className="italic-serif">{form.firstName || 'friend'}.</span>
                     </h2>
                     <p className="mt-4 max-w-md text-sm leading-relaxed text-white/70">
-                      Your inquiry has been captured (demo mode). Once you connect your preferred form backend or email
-                      service, submissions will land straight in your inbox.
+                      Your message has been sent directly to <span className="text-white">{site.email}</span>. I&apos;ll get
+                      back to you as soon as possible.
                     </p>
                     <button
                       onClick={() => {
@@ -211,9 +239,15 @@ export default function Contact() {
                       </span>
                     </label>
 
+                    {error && (
+                      <p className="border border-red-500/40 bg-red-500/10 px-4 py-3 text-xs text-red-200">
+                        {error}
+                      </p>
+                    )}
+
                     <Magnetic>
-                      <button type="submit" className="btn-primary">
-                        Send message <ArrowUpRight />
+                      <button type="submit" disabled={sending} className="btn-primary disabled:opacity-60">
+                        {sending ? 'Sending...' : 'Send message'} <ArrowUpRight />
                       </button>
                     </Magnetic>
                   </motion.form>

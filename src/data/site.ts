@@ -10,12 +10,12 @@
 export const site = {
   name: 'Tanvir',
   fullName: 'Tanvir Hasan',
-  alias: 'AI engineer',
-  role: 'AI Engineer & Creative Developer',
+  alias: 'Software Engineer',
+  role: 'Software Engineer',
   location: 'Based in Dhaka, Bangladesh. Working worldwide.',
-  email: 'hello@tanvir.dev',
+  email: 'mrtanviir01@gmail.com',
   phone: '+880 1700 000 000',
-  cvUrl: '/my-cv.pdf',
+  cvUrl: '/cv.pdf',
   availability: 'Available for new projects — 2027',
   year: new Date().getFullYear(),
   socials: {
@@ -28,7 +28,7 @@ export const site = {
 
 export const hero = {
   greeting: "I'm Tanvir,",
-  italic: 'AI engineer.',
+  italic: 'Software Engineer.',
   intro:
     'AI Engineer & Creative Developer based in Dhaka, working worldwide. I build intelligent systems, immersive 3D websites, mobile apps and automation workflows.',
 }

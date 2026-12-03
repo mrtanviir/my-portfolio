@@ -82,7 +82,7 @@ export function Hero() {
             </Link>
           </Magnetic>
           <Magnetic>
-            <a href={site.cvUrl} download="Tanvir-CV.pdf" className="btn-ghost">
+            <a href={site.cvUrl} download="cv.pdf" className="btn-ghost">
               Download CV <Download />
             </a>
           </Magnetic>

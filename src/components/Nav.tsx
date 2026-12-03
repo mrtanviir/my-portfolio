@@ -83,7 +83,7 @@ export function Nav() {
           <div className="flex items-center gap-2.5">
             <a
               href={site.cvUrl}
-              download="Tanvir-CV.pdf"
+              download="cv.pdf"
               className="hidden items-center gap-1.5 border border-white/15 bg-white/[0.04] px-3 py-2 text-[11px] font-medium uppercase tracking-[0.1em] text-white/85 backdrop-blur-md transition-colors hover:border-accent hover:text-accent sm:inline-flex"
             >
               CV <Download className="h-3 w-3" />
@@ -157,7 +157,7 @@ export function Nav() {
                 ))}
               </div>
               <div className="flex flex-col gap-3">
-                <a href={site.cvUrl} download="Tanvir-CV.pdf" className="btn-ghost w-full justify-center">
+                <a href={site.cvUrl} download="cv.pdf" className="btn-ghost w-full justify-center">
                   Download CV <Download />
                 </a>
                 <Link to="/contact" className="btn-primary w-full justify-center">
