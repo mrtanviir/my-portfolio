@@ -21,7 +21,7 @@ export const site = {
   socials: {
     instagram: 'https://instagram.com/',
     linkedin: 'https://linkedin.com/',
-    github: 'https://github.com/',
+    github: 'https://github.com/mrtanviir',
     dribbble: 'https://dribbble.com/',
   },
 }
@@ -89,7 +89,7 @@ export const projects: Project[] = [
       { value: '2', label: 'FastAPI endpoints (/analyze, /batch)' },
     ],
     gallery: ['/images/projects/detail-sentimentflow.svg', '/images/projects/cover-sentimentflow.svg'],
-    githubUrl: 'https://github.com/',
+    githubUrl: 'https://github.com/mrtanviir/sentimentflow-nlp-pipeline',
   },
 
   // 2) Customer Churn → ML Engineering
@@ -115,7 +115,7 @@ export const projects: Project[] = [
       { value: '0.6585', label: 'Holdout PR-AUC (5-fold CV)' },
     ],
     gallery: ['/images/projects/detail-churn-ml.svg', '/images/projects/cover-churn-ml.svg'],
-    githubUrl: 'https://github.com/',
+    githubUrl: 'https://github.com/mrtanviir/telco-churn-mlops-api',
   },
 
   // 3) RAG Assistant → Generative AI
@@ -141,7 +141,7 @@ export const projects: Project[] = [
       { value: '10 MB', label: 'Upload & dedup guardrails' },
     ],
     gallery: ['/images/projects/detail-rag-assistant.svg', '/images/projects/cover-rag-assistant.svg'],
-    githubUrl: 'https://github.com/',
+    githubUrl: 'https://github.com/mrtanviir/pgvector-rag-document-api',
   },
 
   // 4) Multi-Agent Research → Agentic AI
@@ -167,7 +167,7 @@ export const projects: Project[] = [
       { value: '60s', label: 'Bounded timeout & loop guard' },
     ],
     gallery: ['/images/projects/detail-multi-agent.svg', '/images/projects/cover-multi-agent.svg'],
-    githubUrl: 'https://github.com/',
+    githubUrl: 'https://github.com/mrtanviir/langgraph-multi-agent-researcher',
   },
 
   // 5) Customer Support Agent → Production Agentic AI
@@ -193,7 +193,7 @@ export const projects: Project[] = [
       { value: '100%', label: 'LangSmith node traceability' },
     ],
     gallery: ['/images/projects/detail-support-triage.svg', '/images/projects/triage-langsmith-trace.png'],
-    githubUrl: 'https://github.com/',
+    githubUrl: 'https://github.com/mrtanviir/langgraph-support-triage-agent',
   },
 ]
 
