@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#040d06"/>
+      <stop offset="100%" stop-color="#081e0d"/>
+    </linearGradient>
+    <radialGradient id="g2" cx="50%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#8df542" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#030804" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="d2" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="rgba(255,255,255,0.06)"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg2)"/>
+  <rect width="1600" height="1000" fill="url(#g2)"/>
+  <rect width="1600" height="1000" fill="url(#d2)"/>
+  <rect x="44" y="44" width="1512" height="912" rx="16" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.2"/>
+
+  <text x="96" y="132" fill="#8df542" font-family="'Consolas', monospace" font-size="16" letter-spacing="2.4">01 // ML FOUNDATION — ARCHITECTURE BLUEPRINT</text>
+  <text x="96" y="218" fill="#ffffff" font-family="'Segoe UI', system-ui, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">SentimentFlow <tspan fill="#8df542" font-family="'Georgia', serif" font-style="italic" font-weight="400">NLP Pipeline.</tspan></text>
+  <line x1="96" y1="268" x2="1504" y2="268" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+
+  
+    <g>
+      <rect x="96" y="390" width="316" height="280" rx="14" fill="rgba(4,16,7,0.92)" stroke="rgba(141,245,66,0.34)" stroke-width="1.5"/>
+      <text x="124" y="446" fill="#8df542" font-family="'Consolas', monospace" font-size="22" font-weight="700">STEP 01</text>
+      <line x1="124" y1="468" x2="384" y2="468" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+      <text x="124" y="528" fill="#ffffff" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="600">Data Ingestion (ETL)</text>
+      <text x="124" y="576" fill="#98b39a" font-family="'Consolas', monospace" font-size="16">newspaper3k · NLTK · CSV</text>
+      <rect x="124" y="622" width="76" height="4" rx="2" fill="#8df542" opacity="0.8"/>
+      <line x1="412" y1="530" x2="460" y2="530" stroke="#8df542" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="450,522 450,538 460,530" fill="#8df542"/>
+    </g>
+    <g>
+      <rect x="460" y="390" width="316" height="280" rx="14" fill="rgba(4,16,7,0.92)" stroke="rgba(141,245,66,0.34)" stroke-width="1.5"/>
+      <text x="488" y="446" fill="#8df542" font-family="'Consolas', monospace" font-size="22" font-weight="700">STEP 02</text>
+      <line x1="488" y1="468" x2="748" y2="468" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+      <text x="488" y="528" fill="#ffffff" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="600">Transformer Inference</text>
+      <text x="488" y="576" fill="#98b39a" font-family="'Consolas', monospace" font-size="16">Hugging Face DistilBERT</text>
+      <rect x="488" y="622" width="76" height="4" rx="2" fill="#8df542" opacity="0.8"/>
+      <line x1="776" y1="530" x2="824" y2="530" stroke="#8df542" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="814,522 814,538 824,530" fill="#8df542"/>
+    </g>
+    <g>
+      <rect x="824" y="390" width="316" height="280" rx="14" fill="rgba(4,16,7,0.92)" stroke="rgba(141,245,66,0.34)" stroke-width="1.5"/>
+      <text x="852" y="446" fill="#8df542" font-family="'Consolas', monospace" font-size="22" font-weight="700">STEP 03</text>
+      <line x1="852" y1="468" x2="1112" y2="468" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+      <text x="852" y="528" fill="#ffffff" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="600">FastAPI Service</text>
+      <text x="852" y="576" fill="#98b39a" font-family="'Consolas', monospace" font-size="16">Lazy Load · Pydantic</text>
+      <rect x="852" y="622" width="76" height="4" rx="2" fill="#8df542" opacity="0.8"/>
+      <line x1="1140" y1="530" x2="1188" y2="530" stroke="#8df542" stroke-width="2.5" stroke-dasharray="5 4"/><polygon points="1178,522 1178,538 1188,530" fill="#8df542"/>
+    </g>
+    <g>
+      <rect x="1188" y="390" width="316" height="280" rx="14" fill="rgba(4,16,7,0.92)" stroke="rgba(141,245,66,0.34)" stroke-width="1.5"/>
+      <text x="1216" y="446" fill="#8df542" font-family="'Consolas', monospace" font-size="22" font-weight="700">STEP 04</text>
+      <line x1="1216" y1="468" x2="1476" y2="468" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+      <text x="1216" y="528" fill="#ffffff" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="600">Analytics Dashboard</text>
+      <text x="1216" y="576" fill="#98b39a" font-family="'Consolas', monospace" font-size="16">Streamlit · Charts · ROC</text>
+      <rect x="1216" y="622" width="76" height="4" rx="2" fill="#8df542" opacity="0.8"/>
+      
+    </g>
+
+  <text x="96" y="886" fill="#98b39a" font-family="'Consolas', monospace" font-size="15" letter-spacing="1.4">STACK: Python  ·  Hugging Face  ·  DistilBERT  ·  FastAPI  ·  Streamlit  ·  NLTK</text>
+</svg>

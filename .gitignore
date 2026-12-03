@@ -1,0 +1,16 @@
+node_modules
+dist
+*.local
+*.tsbuildinfo
+.DS_Store
+.vercel
+.vscode/*
+!.vscode/extensions.json
+
+# Root-only local reference media & raw archives (deployed assets live in public/)
+/Inspiration/
+/public/projects/
+/hero-image.png
+/about-hero format.png
+/tanvir-black.png
+/my-cv.pdf
